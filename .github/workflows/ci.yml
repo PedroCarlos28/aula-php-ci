@@ -24,4 +24,4 @@ jobs:
 
       # 3) Rodar os testes
       - name: Executar testes PHP
-        run: php src/test.php
+        run: php -d zend.assertions=1 src/test.php
